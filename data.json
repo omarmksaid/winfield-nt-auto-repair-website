@@ -1,0 +1,242 @@
+{
+    "formatted_address": "5841 Winfield Blvd, San Jose, CA 95123, USA",
+    "formatted_phone_number": "(408) 620-1519",
+    "geometry": {
+        "location": {
+            "lat": 37.2470504,
+            "lng": -121.8689691
+        },
+        "viewport": {
+            "northeast": {
+                "lat": 37.2484324802915,
+                "lng": -121.8675688197085
+            },
+            "southwest": {
+                "lat": 37.2457345197085,
+                "lng": -121.8702667802915
+            }
+        }
+    },
+    "name": "Winfield NT Auto Repair LLC",
+    "opening_hours": {
+        "open_now": false,
+        "periods": [
+            {
+                "close": {
+                    "day": 1,
+                    "time": "1800"
+                },
+                "open": {
+                    "day": 1,
+                    "time": "0930"
+                }
+            },
+            {
+                "close": {
+                    "day": 2,
+                    "time": "1800"
+                },
+                "open": {
+                    "day": 2,
+                    "time": "0930"
+                }
+            },
+            {
+                "close": {
+                    "day": 3,
+                    "time": "1800"
+                },
+                "open": {
+                    "day": 3,
+                    "time": "0930"
+                }
+            },
+            {
+                "close": {
+                    "day": 4,
+                    "time": "1800"
+                },
+                "open": {
+                    "day": 4,
+                    "time": "0930"
+                }
+            },
+            {
+                "close": {
+                    "day": 5,
+                    "time": "1800"
+                },
+                "open": {
+                    "day": 5,
+                    "time": "0930"
+                }
+            },
+            {
+                "close": {
+                    "day": 6,
+                    "time": "1800"
+                },
+                "open": {
+                    "day": 6,
+                    "time": "0930"
+                }
+            }
+        ],
+        "weekday_text": [
+            "Monday: 9:30\u202fAM\u2009\u2013\u20096:00\u202fPM",
+            "Tuesday: 9:30\u202fAM\u2009\u2013\u20096:00\u202fPM",
+            "Wednesday: 9:30\u202fAM\u2009\u2013\u20096:00\u202fPM",
+            "Thursday: 9:30\u202fAM\u2009\u2013\u20096:00\u202fPM",
+            "Friday: 9:30\u202fAM\u2009\u2013\u20096:00\u202fPM",
+            "Saturday: 9:30\u202fAM\u2009\u2013\u20096:00\u202fPM",
+            "Sunday: Closed"
+        ]
+    },
+    "photos": [
+        {
+            "height": 2268,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/109777140167685707123\">Scott Bordelon</a>"
+            ],
+            "photo_reference": "AWn5SU4kR6oovs1SdqR5XB_CQOmtVJNbwtXBXNiaS2PLCa34JorUpgKfFVy6cXMn3uZ0y0-_MtPEfADiiNE8BCXlMyTNTvaIsHO1kvmpVSORVbFGqf8RdqaoXKyuH0u7SWiJEWti32-TRiF02S9yp6bj3BmIoEZUawYR_9Antt1GIDo5V7WtQdFIP6RIlwY1rKe_wvt5aNQIiEu-H43ImED83MgTMy8dsrFuO9TUSHp1nOrs9KO0FQCgPf1gVMpebrrhZr9DrtcpCQSaHirnIJ0D8lJEVWCt_JleZXFQ1dqa4-iC6Is0SDFzOo6eqXyz29sfcjZinj3G7z8EOHIhNCAI8Pkg-iGpWLrQBevR_LgO1Kx4BZnDfz04_P6G2G-3pMP5qCX-VQ4YeyR-lJ2DVZwtGTP6kgVT73NEL-8jp66jWtKBaQ",
+            "width": 4032
+        },
+        {
+            "height": 3456,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/114240372029221796020\">Moonboy 77</a>"
+            ],
+            "photo_reference": "AWn5SU4C_SK4dB8F_40_7gIFJ43eBX4cCvhtp04rnsj4YbJxP4nLrhwSyFKYSlAgzHqTLJ-gV23TNA7F_xbRpTqK-LsaFjKa40wFI9vV-aWf3Duef4id4PVjiZ-4HN9WC49HXOUYCtmMWArJ6lJdLPD9TwqTcpFVUCokSLaFMtjdhlFgbY8c0lbDbQ3ACs9IsaPN6H40r8lIUYt1Ehms8R1ciwrcFmWT0JenaBAe_Wqev8xuw8Bykxp-4kVO7uG18R1sluANGKtJFzw36HVSSNXuSznp-zNZB7dngZhdxRG6LZLgQeO9kb0BaBDfVUoTUa2I9n9ZnZC8K3Ah5AwQMgAsDhm_FMJ1Gi_TBmJrJz0kkM7io64gn1ho4daHhgPLHALiA-QLCJPAc2aJ9u1fbArjcMceDofje_SbW15dauSKPnY",
+            "width": 4608
+        },
+        {
+            "height": 2268,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/109777140167685707123\">Scott Bordelon</a>"
+            ],
+            "photo_reference": "AWn5SU6A9vg-ooidVHFykzn96Vu4-uiUgheGpyXDy42TaQFXs44su7PMtnjs4VDeQEd7eIbZTb7Zagv1TnZETrwS3kUNqS9O7LG9wA1H8FBNY6z7X01nHrXa_zkd3IP3dLjFmjNH8JNL4bHLApGXpPJEArnAg0cB8hU3g4AD28VWAt33lljn2lDM-U2fwnS7Sf7fxBPidhvnlg7UgMp_qFjoF20ccRaa9nqnOjSho4YQ3w2lX5lbQlYWP6UjjAT5OTaHtPxaJ8fVE4l2pbP0gwnNJiSx7-q252Gi17Jz4mo-FetMDft8EqWLtbpl_QvzQbZKc1yCClo-IwI372HUDYqjdTiwqu3ydhyH7Hg2wu9hyUxvFz4Sfhv5WKyuyIye_5lNPRiktrwM5G4XDkbyYVQB7WkskT-ONowCxY6tc4Cfzwfssg",
+            "width": 4032
+        },
+        {
+            "height": 4000,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/100204313646609797260\">Ameer</a>"
+            ],
+            "photo_reference": "AWn5SU77mxaKXqTgj2XGORRCMKCzzLYXBhuCmDzKXknrYI-c7zijrieRBetJ76NMgSQFsBlBK9Bpk2TPVnkVaS0Dlxc-Ik9dW_IINhsfIvP6b3ulD_IkusPQ7KBGrdT1W7KyVmUccOkL7wih8aUYv1FzQeub4lCFEm3r65FJBcnynGwif5zp7hTm5KapkHWS6D0EAhJxjRJN3bTiiPkRYz56dAnws0lHyDYmINBYDXhOFvpJMZ13gn6FFVQK5ayixYP1lHxsiPIqLPrH-BcuRgBIeW1uXw9f8-S0zdfQwOa65QdwevjizLcPdaHo_gOSrIeQHoGmVPu7gfk_QXRi2bfHCmFqO41ysVGXlEO0p5iLNapRdUqk6kPlRUsV_XP6MyUzZlbvT4TtnH2Pzq70-TCvbLM7d_mh5dA3gdrugVhH7cc",
+            "width": 3000
+        },
+        {
+            "height": 1334,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/109257428279351059411\">Winfield NT Auto Repair LLC</a>"
+            ],
+            "photo_reference": "AWn5SU7Jv4loV1XJhxrUzIrF3B_qEiwVpnxhVyTz6gYFtI2KVoJzZ0jwm2tNrDlqo3VOh1ZNvYfFjg4n6fwh-gEUCAVrhqW8Any4Z9aFboUKedsU7YlVlK6pjby6LPbbs3HVr2F2AyaJpkCQubT_AMjNzYK5To3I3ij0BmKcCO6hOl2jlGoICerSTgYNEa8XMPS9S0xRUUnspdc3-tYsbtYjHsB-nGTaHgacEbj11yxCNIE0Ql7_9PMuP1cNYchrSN26ts1FnNOhnf5zPVbekXWgCl4csZPw_4E-dHN7neEpoHH_bg",
+            "width": 750
+        },
+        {
+            "height": 4000,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/100204313646609797260\">Ameer</a>"
+            ],
+            "photo_reference": "AWn5SU67qiee8O7KHWLx6EkuXA0lDzWK-tVGua0UKe2cjEehTpek7hqM26fnubQCVlOhJpGxqRpi0Iqp5vYb234C68CpXslvWkxaf4UgbAgIqfVol2RdxOFKPEcD9fCGBrtMtuIc241EL8GuxnPnSBX1rczwhrYBL_92f_uhBWA-z_0M62DhugEbNWeGrP32GYFzoNQ0DCsXOqyHGT1Khz-GcU473cJdpu1NMr3uSRR8JqTusHLuCN9hZqI9K7tjd2v9Qr-dCc9KSfpwZCYTm2aDs4BzOOI3bLLAzu9xEWpDYsP_dVJpkg_nqvFX-LDJnVPUzKdstFoRpKmrNSe8e1ZNRm4xGtmqG3YE0L8hzzkqYqmxCczKv3-dd8yZYTJu_zvDPaKhCT4O3lLy9hGeaykhn5oO2YHoYzrng5a05BMculA-4w",
+            "width": 3000
+        },
+        {
+            "height": 3456,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/114240372029221796020\">Moonboy 77</a>"
+            ],
+            "photo_reference": "AWn5SU5fqioL1buD638m0saLYLSV8syocdegRR2LtydBAzEzyJFiLZr32J3NK5n8_IFPeGktvPR14yRUpxuAtFlw9KyHfx8jf_6U_ewUu3-qfQsTKfq1yMVitDp1SQJhMKVndukewKm7ZqCKkTDCzlEhQ43j-oEbBFxZtzFoX1SNCzcXCubJM8SQua6pnn-Cxn7EB4YDK81-8rngkyePFwu76DFQbQacqGN5nCL6pxtTvI04vuSBvD5JQUd49qTOz0tXqe_kGSCQSJ5cg2TLYRYdPot6Sl97me5B409tJorh5xl1sMM2HeOhMRSc3PMdsDk6PU_mbpdK-VmMOxHG1ovCfXOusED_iRFY_RjIZuID90nX-XadfELtabmQuapZgg9y06-gNvHi7D6JBnv0QLKi33ZYZXcdgfM1xvtqNLR5tAfUtHI",
+            "width": 4608
+        },
+        {
+            "height": 2268,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/109777140167685707123\">Scott Bordelon</a>"
+            ],
+            "photo_reference": "AWn5SU7C1SdzWfZuk8v60GRlhQ7-8GKeH1sZf_YREG80xqog9Z12Znp7jXjrUpNxIIhPYLbwPeeTeo2jlqqe3wLg-1KrDUe2rK7lEC4vXYuLTK5pxwXZrFWsWFBR-1FLGcoP_3oo6En2_aw5HrkHVSlOpPZtGXd91g9a20vSfKTW2_CUh9IPxsUWs3zNu7paICSs1kNTGNaq9vq1ici3thfIWx9i1F_9DcME0G-6aq64BRM4Y_j7yWQ6gG4DqDQweFFzuO8NOTzVIpSR_IYdYX-IMpstH5OYk-OKnx7sMbbbUn3nG7CfUmeDbsaarkH8YY19aDJec27RN4QV17yyX_kAPZGS8TNLQ4tnf80iXPGfE5fjjj8L18Ws6YZtGdO6KklpXQt6HtKV2paZY5qiuGz74P5fENQzbvHE_4L2D5KHGWSORA",
+            "width": 4032
+        },
+        {
+            "height": 2268,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/109777140167685707123\">Scott Bordelon</a>"
+            ],
+            "photo_reference": "AWn5SU6dhx_ug1LSPt3VZBdSYZ9mIbnF7sWV9NhHYxMX-ilVmWTrWBlZ8M2Rp8sAho0oHXeP06wOm2tBlK1jfSJG-a2JqUm13xhsTKLKZ5H57MbRt_mS9OhzmMqGihWL5pnJ0m9vDJOW_hADah0IV-nVxUoJ2U1mGZtraZTHZpDyKS7LuSbSQWisWlE3_oGk3WLT9qMvofWY9-FkvVOUj8SoCebN_ZogaIhcAdAmIhdhc9TCsK_mK_eys25B4oM2umwEUssUE0FN0ls4TZqhhSb_9bKyDNToZaFvvXnMoCDfWfuUfjRR0QZ7ST-JHHUawyAgmO8Smt3MHq2pM5KHyoSF8uIWi0Il2CINbpvBdjy8dhlpylmTwkdjhIUPrLIVYr6OpYVqfaZmUPQJHLYOvjXefz02KUTLL8qXLki0-nar1oag-W9k",
+            "width": 4032
+        },
+        {
+            "height": 2268,
+            "html_attributions": [
+                "<a href=\"https://maps.google.com/maps/contrib/109777140167685707123\">Scott Bordelon</a>"
+            ],
+            "photo_reference": "AWn5SU61WJN5NAh6CCWXooNMz2YA8dmHZHRmfbyThd3uYelSlRjjFW-8Gl-SUIvnYW_t1P-arDTyaVMZptc629I0SxADqYwK0IFhk6Q1m9jmS1lVMTiqaIpEHbuG9UkqD2ZnMxsgQg6i0fNucJr6ff7mD5XAZOp-eSXRQYhdXgK2Rxir_7NzEFzF-Z1B47Eviv64xkitkU5JBN4BGAqrAH136MP6L2Ydh_BzdsBmA8T9Zd9GQH0gr0f8lFVao-1TDL-bhjvlb6a1c7XjM1NkKxZgFM6MW2-5XAXzriCIES5iU2pB_UxFHyDuJZFQSsOSegJhFAF4gq_igRdgbYkG4YCu0HevvvYx6hesGgyRUTw7D5sEVhpEDBOmLLn-AfGfmdoqKaVMpZmJ2LtH0zaLY8taTaaQ4MJwEbiNwMamVrD15RU7cA",
+            "width": 4032
+        }
+    ],
+    "rating": 4.9,
+    "reviews": [
+        {
+            "author_name": "siobhan daukes",
+            "author_url": "https://www.google.com/maps/contrib/112216531201895386400/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX18FsYTG_C8rvAA6oGQMbeadcRB-0lsnssbCsUnnsdBstaps53mw=s128-c0x00000000-cc-rp-mo-ba3",
+            "rating": 5,
+            "relative_time_description": "6 months ago",
+            "text": "I took my Car in today and Josh saw it immediately and within minutes had diagnosed it and resolved it (it wasn\u2019t complicated).\n\nHe then gave me some great tips for the prevention of other issues my Jeep may face as it gets older so I can now keep an eye out and take it in early before it gets serious & costly.\n\nBoth the receptionist who helped me first (I didn\u2019t catch her name) and Josh were friendly, polite and super cheerful.\n\nI won\u2019t be going anywhere else for the care and maintenance of Dora (that\u2019s my car\u2019s name) life as I know these guys will take care of whatever I need.\n\nThank you for such great service and being such kind friendly people. It makes all the difference when you see smiles \ud83d\ude0a",
+            "time": 1746841106,
+            "translated": false
+        },
+        {
+            "author_name": "Unitedwestand Unitedweallmustbe",
+            "author_url": "https://www.google.com/maps/contrib/109978973667072388863/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLEOari2YGuBTO3SOkiwG-5JeGlTO0M1MvJLfNgYaTsFQOtYw=s128-c0x00000000-cc-rp-mo",
+            "rating": 5,
+            "relative_time_description": "5 months ago",
+            "text": "My apologies for taking some time to do this but these guys deserve it. I had brought my car in with noise underneath my car and my e brake busted. Nick had hoped in my car and he determined it was something worse.. after a closer diagnosis Nick had told me I had a broken driveshaft. Nick was with me every step of the way and when I got my car back it was like nothing had happened. Nick and the guys go over and beyond to make sure your car is taken care of. They make you feel like family which makes me feel comfortable knowing my car is in their hands. They are honest and knowledgeable every step of the way. Thank you Nick and the rest of the guys for helping me out and doing a great job! I will be back myself and I recommend anyone with any car issues to come see these guys!",
+            "time": 1750025689,
+            "translated": false
+        },
+        {
+            "author_name": "andrew troxell",
+            "author_url": "https://www.google.com/maps/contrib/102331793828637720931/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXkrajPLSiib4lksaVFGjoE189XD89608RcgBtKVXYQeKKKWNXR=s128-c0x00000000-cc-rp-mo",
+            "rating": 5,
+            "relative_time_description": "6 months ago",
+            "text": "5 Stars \u2013 Quick, Honest, and Excellent Service!\n\nWe had a great experience working with Nick ! Our 2017 Subaru Outback was overheating and needed urgent attention. Nick diagnosed the issue quickly. It turned out to be the water pump, thermostat, and both radiator hoses. He was transparent about the work needed, offered a very reasonable price for everything, and got the entire job done same-day, which was a huge relief.\n\nIt\u2019s hard to find shops that are this honest, efficient, and cost-effective. Nick made us feel taken care of every step of the way. We\u2019re grateful for his professionalism and fast turnaround. Highly recommend this shop if you want quality service without the dealership price tag.",
+            "time": 1746934322,
+            "translated": false
+        },
+        {
+            "author_name": "Deborah Moore",
+            "author_url": "https://www.google.com/maps/contrib/102627385672263664449/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUE9dDQbObvELc9olrqgmGdu3-fZUg66VD9ySIZgM9LKG6tQTrN=s128-c0x00000000-cc-rp-mo",
+            "rating": 5,
+            "relative_time_description": "2 months ago",
+            "text": "I will NEVER take my car anywhere else! Nick is the best! They\u2019re very fair and honest and get the job done fast!",
+            "time": 1758938278,
+            "translated": false
+        },
+        {
+            "author_name": "Michell Provax",
+            "author_url": "https://www.google.com/maps/contrib/101600217486110241147/reviews",
+            "language": "en",
+            "original_language": "en",
+            "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJCJmGk0r-SisXdRITJNTmg0hY-nHxptDqG22flhJWhUNtT3w=s128-c0x00000000-cc-rp-mo",
+            "rating": 5,
+            "relative_time_description": "2 months ago",
+            "text": "My family and I have been coming here for past 10 years. honest. Quick and fair pricing for parts and materials. Best of all they stand by their work! I\u2019d give 10 stars if it could",
+            "time": 1757636732,
+            "translated": false
+        }
+    ],
+    "user_ratings_total": 123,
+    "business_type": "auto_shop"
+}

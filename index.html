@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Winfield NT Auto Repair LLC - Auto Repair & Service</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="sticky-nav">
+  <div class="nav-container">
+    <span class="nav-logo">Winfield NT Auto Repair LLC</span>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeNav()">Home</a></li>
+      <li><a href="#services" onclick="closeNav()">Services</a></li>
+      <li><a href="#about" onclick="closeNav()">About</a></li>
+      <li><a href="#gallery" onclick="closeNav()">Gallery</a></li>
+      <li><a href="#reviews" onclick="closeNav()">Reviews</a></li>
+      <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="home" class="hero auto-hero">
+  <h1>Winfield NT Auto Repair LLC</h1>
+  <p class="tagline">Professional Auto Repair & Service</p>
+  <p>5841 Winfield Blvd, San Jose, CA 95123, USA</p>
+  <p class="phone">(408) 620-1519</p>
+</header>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+<div class="services-wrapper">
+  <div class="services-headers desktop-only">
+    <div class="service-header" onclick="toggleService('oil')">
+      <h3>Oil Changes <span class="arrow">▼</span></h3>
+    </div>
+    <div class="service-header" onclick="toggleService('brakes')">
+      <h3>Brake Repair <span class="arrow">▼</span></h3>
+    </div>
+    <div class="service-header" onclick="toggleService('diagnostics')">
+      <h3>Engine Diagnostics <span class="arrow">▼</span></h3>
+    </div>
+    <div class="service-header" onclick="toggleService('transmission')">
+      <h3>Transmission Service <span class="arrow">▼</span></h3>
+    </div>
+  </div>
+  
+  <div class="service-details desktop-details" id="oil">
+    <div class="detail-tile">
+      <h4>Conventional Oil</h4>
+      <p>Standard motor oil for everyday driving. Cost-effective option for older vehicles.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Synthetic Blend</h4>
+      <p>Mix of conventional and synthetic oils. Better protection than conventional at a moderate price.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Full Synthetic</h4>
+      <p>Premium protection with superior performance in extreme temperatures and conditions.</p>
+    </div>
+  </div>
+  
+  <div class="service-details desktop-details" id="brakes">
+    <div class="detail-tile">
+      <h4>Brake Pads</h4>
+      <p>Replacement of worn brake pads with high-quality ceramic or semi-metallic options.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Rotor Service</h4>
+      <p>Rotor resurfacing or replacement to ensure smooth, safe braking performance.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Brake Fluid</h4>
+      <p>Complete brake fluid flush to maintain optimal braking system performance.</p>
+    </div>
+  </div>
+  
+  <div class="service-details desktop-details" id="diagnostics">
+    <div class="detail-tile">
+      <h4>Computer Scan</h4>
+      <p>Advanced diagnostic tools to identify engine problems and error codes.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Performance Testing</h4>
+      <p>Comprehensive engine performance analysis to optimize power and efficiency.</p>
+    </div>
+  </div>
+  
+  <div class="service-details desktop-details" id="transmission">
+    <div class="detail-tile">
+      <h4>Fluid Change</h4>
+      <p>Regular transmission fluid replacement to ensure smooth shifting and longevity.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Filter Replacement</h4>
+      <p>Transmission filter service to maintain clean fluid circulation.</p>
+    </div>
+    <div class="detail-tile">
+      <h4>Repair Service</h4>
+      <p>Expert transmission repairs for both automatic and manual transmissions.</p>
+    </div>
+  </div>
+  
+  <div class="mobile-services">
+    <div class="service-category">
+      <div class="service-header" onclick="toggleMobileService('oil-mobile')">
+        <h3>Oil Changes <span class="arrow">▼</span></h3>
+      </div>
+      <div class="service-details" id="oil-mobile">
+        <div class="detail-tile">
+          <h4>Conventional Oil</h4>
+          <p>Standard motor oil for everyday driving. Cost-effective option for older vehicles.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Synthetic Blend</h4>
+          <p>Mix of conventional and synthetic oils. Better protection than conventional at a moderate price.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Full Synthetic</h4>
+          <p>Premium protection with superior performance in extreme temperatures and conditions.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="service-category">
+      <div class="service-header" onclick="toggleMobileService('brakes-mobile')">
+        <h3>Brake Repair <span class="arrow">▼</span></h3>
+      </div>
+      <div class="service-details" id="brakes-mobile">
+        <div class="detail-tile">
+          <h4>Brake Pads</h4>
+          <p>Replacement of worn brake pads with high-quality ceramic or semi-metallic options.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Rotor Service</h4>
+          <p>Rotor resurfacing or replacement to ensure smooth, safe braking performance.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Brake Fluid</h4>
+          <p>Complete brake fluid flush to maintain optimal braking system performance.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="service-category">
+      <div class="service-header" onclick="toggleMobileService('diagnostics-mobile')">
+        <h3>Engine Diagnostics <span class="arrow">▼</span></h3>
+      </div>
+      <div class="service-details" id="diagnostics-mobile">
+        <div class="detail-tile">
+          <h4>Computer Scan</h4>
+          <p>Advanced diagnostic tools to identify engine problems and error codes.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Performance Testing</h4>
+          <p>Comprehensive engine performance analysis to optimize power and efficiency.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="service-category">
+      <div class="service-header" onclick="toggleMobileService('transmission-mobile')">
+        <h3>Transmission Service <span class="arrow">▼</span></h3>
+      </div>
+      <div class="service-details" id="transmission-mobile">
+        <div class="detail-tile">
+          <h4>Fluid Change</h4>
+          <p>Regular transmission fluid replacement to ensure smooth shifting and longevity.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Filter Replacement</h4>
+          <p>Transmission filter service to maintain clean fluid circulation.</p>
+        </div>
+        <div class="detail-tile">
+          <h4>Repair Service</h4>
+          <p>Expert transmission repairs for both automatic and manual transmissions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="about-modal">
+<h2>About Us</h2>
+<p>At Winfield NT Auto Repair LLC, we pride ourselves on providing exceptional service with a personal touch. Our dedicated team, led by knowledgeable professionals like Josh and Nick, is committed to diagnosing and resolving your vehicle's issues promptly, while also offering valuable maintenance tips to keep your car in top shape. With a friendly atmosphere and a genuine care for our customers, we strive to make every visit feel like family, ensuring you leave with confidence and peace of mind.</p>
+</div>
+</section>
+
+<section id="gallery" class="gallery">
+<h2>Our Work</h2>
+<div class="grid" id="gallery-grid">
+<img src="images/places_0.jpg"/><img src="images/places_1.jpg"/><img src="images/places_2.jpg"/><img src="images/places_3.jpg"/><img src="images/places_4.jpg"/><img src="images/places_5.jpg"/><img src="images/places_6.jpg"/><img src="images/places_7.jpg"/><img src="images/stock_3.jpg"/><img src="images/stock_2.jpg"/><img src="images/stock_0.jpg"/><img src="images/stock_1.jpg"/><img src="images/stock_5.jpg"/><img src="images/stock_4.jpg"/><img src="images/stock_6.jpg"/><img src="images/stock_7.jpg"/><img src="images/stock_8.jpg"/>
+</div>
+<button class="show-more-btn" id="showMoreBtn" onclick="toggleGallery()" style="display: none;">Show More</button>
+</section>
+
+<section id="reviews" class="reviews">
+<h2>What Customers Say About Us</h2>
+<div class="reviews-summary">
+<p>Customers rave about the exceptional service at Winfield NT Auto Repair LLC, highlighting the team's friendly and knowledgeable staff who provide quick diagnoses and valuable preventative tips. Many appreciate the personal touch, feeling like family, and express confidence in returning for future car care needs, making it clear that this shop is a trusted choice for reliable auto repairs.</p>
+</div>
+<div class="reviews-carousel"><div class="reviews-track">
+        <div class="review">
+            <div class="review-header">
+                <img src="https://lh3.googleusercontent.com/a-/ALV-UjX18FsYTG_C8rvAA6oGQMbeadcRB-0lsnssbCsUnnsdBstaps53mw=s128-c0x00000000-cc-rp-mo-ba3" alt="siobhan daukes" class="profile-img">
+                <div>
+                    <h3>siobhan daukes</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+            <p class="review-text">
+                <span class="review-short">I took my Car in today and Josh saw it immediately and within minutes had diagnosed it and resolved it (it wasn’t complicated).
+
+He then gave me some great tips for the prevention of other issues my J...</span>
+                <span class="review-full" style="display: none;">I took my Car in today and Josh saw it immediately and within minutes had diagnosed it and resolved it (it wasn’t complicated).
+
+He then gave me some great tips for the prevention of other issues my Jeep may face as it gets older so I can now keep an eye out and take it in early before it gets serious & costly.
+
+Both the receptionist who helped me first (I didn’t catch her name) and Josh were friendly, polite and super cheerful.
+
+I won’t be going anywhere else for the care and maintenance of Dora (that’s my car’s name) life as I know these guys will take care of whatever I need.
+
+Thank you for such great service and being such kind friendly people. It makes all the difference when you see smiles 😊</span>
+                <button class="see-more-review" onclick="toggleReview(0)">See More</button>
+            </p>
+        </div>
+        
+        <div class="review">
+            <div class="review-header">
+                <img src="https://lh3.googleusercontent.com/a/ACg8ocLEOari2YGuBTO3SOkiwG-5JeGlTO0M1MvJLfNgYaTsFQOtYw=s128-c0x00000000-cc-rp-mo" alt="Unitedwestand Unitedweallmustbe" class="profile-img">
+                <div>
+                    <h3>Unitedwestand Unitedweallmustbe</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+            <p class="review-text">
+                <span class="review-short">My apologies for taking some time to do this but these guys deserve it. I had brought my car in with noise underneath my car and my e brake busted. Nick had hoped in my car and he determined it was so...</span>
+                <span class="review-full" style="display: none;">My apologies for taking some time to do this but these guys deserve it. I had brought my car in with noise underneath my car and my e brake busted. Nick had hoped in my car and he determined it was something worse.. after a closer diagnosis Nick had told me I had a broken driveshaft. Nick was with me every step of the way and when I got my car back it was like nothing had happened. Nick and the guys go over and beyond to make sure your car is taken care of. They make you feel like family which makes me feel comfortable knowing my car is in their hands. They are honest and knowledgeable every step of the way. Thank you Nick and the rest of the guys for helping me out and doing a great job! I will be back myself and I recommend anyone with any car issues to come see these guys!</span>
+                <button class="see-more-review" onclick="toggleReview(1)">See More</button>
+            </p>
+        </div>
+        
+        <div class="review">
+            <div class="review-header">
+                <img src="https://lh3.googleusercontent.com/a-/ALV-UjXkrajPLSiib4lksaVFGjoE189XD89608RcgBtKVXYQeKKKWNXR=s128-c0x00000000-cc-rp-mo" alt="andrew troxell" class="profile-img">
+                <div>
+                    <h3>andrew troxell</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+            <p class="review-text">
+                <span class="review-short">5 Stars – Quick, Honest, and Excellent Service!
+
+We had a great experience working with Nick ! Our 2017 Subaru Outback was overheating and needed urgent attention. Nick diagnosed the issue quickly. It...</span>
+                <span class="review-full" style="display: none;">5 Stars – Quick, Honest, and Excellent Service!
+
+We had a great experience working with Nick ! Our 2017 Subaru Outback was overheating and needed urgent attention. Nick diagnosed the issue quickly. It turned out to be the water pump, thermostat, and both radiator hoses. He was transparent about the work needed, offered a very reasonable price for everything, and got the entire job done same-day, which was a huge relief.
+
+It’s hard to find shops that are this honest, efficient, and cost-effective. Nick made us feel taken care of every step of the way. We’re grateful for his professionalism and fast turnaround. Highly recommend this shop if you want quality service without the dealership price tag.</span>
+                <button class="see-more-review" onclick="toggleReview(2)">See More</button>
+            </p>
+        </div>
+        
+        <div class="review">
+            <div class="review-header">
+                <img src="https://lh3.googleusercontent.com/a-/ALV-UjUE9dDQbObvELc9olrqgmGdu3-fZUg66VD9ySIZgM9LKG6tQTrN=s128-c0x00000000-cc-rp-mo" alt="Deborah Moore" class="profile-img">
+                <div>
+                    <h3>Deborah Moore</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+            <p>I will NEVER take my car anywhere else! Nick is the best! They’re very fair and honest and get the job done fast!</p>
+        </div>
+        
+        <div class="review">
+            <div class="review-header">
+                <img src="https://lh3.googleusercontent.com/a/ACg8ocJCJmGk0r-SisXdRITJNTmg0hY-nHxptDqG22flhJWhUNtT3w=s128-c0x00000000-cc-rp-mo" alt="Michell Provax" class="profile-img">
+                <div>
+                    <h3>Michell Provax</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                </div>
+            </div>
+            <p>My family and I have been coming here for past 10 years. honest. Quick and fair pricing for parts and materials. Best of all they stand by their work! I’d give 10 stars if it could</p>
+        </div>
+        </div><button class="carousel-btn prev" onclick="moveCarousel(-1)">‹</button><button class="carousel-btn next" onclick="moveCarousel(1)">›</button><div class="pagination-dots"><div class="desktop-dots"><span class="dot active" onclick="goToSlide(0)"></span><span class="dot" onclick="goToSlide(1)"></span><span class="dot" onclick="goToSlide(2)"></span></div><div class="mobile-dots"><span class="dot active" onclick="goToSlide(0)"></span><span class="dot" onclick="goToSlide(1)"></span><span class="dot" onclick="goToSlide(2)"></span><span class="dot" onclick="goToSlide(3)"></span><span class="dot" onclick="goToSlide(4)"></span></div></div></div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<div class="contact-container">
+  <div class="contact-info">
+    <h3>Visit Our Shop</h3>
+    <p><strong>Address:</strong><br>5841 Winfield Blvd, San Jose, CA 95123, USA</p>
+    <p><strong>Phone:</strong> (408) 620-1519</p>
+    
+    <div class="hours">
+      <h4>Operating Hours</h4>
+      <p>Monday: 9:30 AM – 6:00 PM</p><p>Tuesday: 9:30 AM – 6:00 PM</p><p>Wednesday: 9:30 AM – 6:00 PM</p><p>Thursday: 9:30 AM – 6:00 PM</p><p>Friday: 9:30 AM – 6:00 PM</p><p>Saturday: 9:30 AM – 6:00 PM</p><p>Sunday: Closed</p>
+    </div>
+  </div>
+  <div class="contact-form">
+    <h3>Get In Touch</h3>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+      <input type="email" placeholder="Email Address" required>
+      <input type="text" placeholder="Subject" required>
+      <textarea placeholder="Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+</section>
+
+<footer>
+<p>Winfield NT Auto Repair LLC © All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleNav() {
+  document.getElementById('navLinks').classList.toggle('active');
+}
+function closeNav() {
+  document.getElementById('navLinks').classList.remove('active');
+}
+function toggleService(serviceId) {
+  const allDetails = document.querySelectorAll('.desktop-details');
+  const allHeaders = document.querySelectorAll('.desktop-only .service-header');
+  const allArrows = document.querySelectorAll('.desktop-only .arrow');
+  
+  allDetails.forEach(detail => {
+    if (detail.id !== serviceId) {
+      detail.classList.remove('active');
+    }
+  });
+  
+  allHeaders.forEach(header => {
+    header.classList.remove('active');
+  });
+  
+  allArrows.forEach(arrow => {
+    arrow.style.transform = 'rotate(0deg)';
+  });
+  
+  const details = document.getElementById(serviceId);
+  const clickedHeader = event.target.closest('.service-header');
+  const clickedArrow = clickedHeader.querySelector('.arrow');
+  
+  details.classList.toggle('active');
+  
+  if (details.classList.contains('active')) {
+    clickedHeader.classList.add('active');
+    clickedArrow.style.transform = 'rotate(180deg)';
+  } else {
+    clickedHeader.classList.remove('active');
+    clickedArrow.style.transform = 'rotate(0deg)';
+  }
+}
+
+function toggleMobileService(serviceId) {
+  const details = document.getElementById(serviceId);
+  const clickedHeader = event.target.closest('.service-header');
+  const clickedArrow = clickedHeader.querySelector('.arrow');
+  
+  details.classList.toggle('active');
+  
+  if (details.classList.contains('active')) {
+    clickedArrow.style.transform = 'rotate(180deg)';
+  } else {
+    clickedArrow.style.transform = 'rotate(0deg)';
+  }
+}
+
+function toggleGallery() {
+  const grid = document.getElementById('gallery-grid');
+  const btn = document.getElementById('showMoreBtn');
+  
+  if (grid.classList.contains('collapsed')) {
+    grid.classList.remove('collapsed');
+    btn.textContent = 'Show Less';
+  } else {
+    grid.classList.add('collapsed');
+    btn.textContent = 'Show More';
+  }
+}
+
+function toggleReview(index) {
+  const review = document.querySelectorAll('.review')[index];
+  const shortText = review.querySelector('.review-short');
+  const fullText = review.querySelector('.review-full');
+  const button = review.querySelector('.see-more-review');
+  
+  if (fullText.style.display === 'none') {
+    shortText.style.display = 'none';
+    fullText.style.display = 'inline';
+    button.textContent = 'See Less';
+  } else {
+    shortText.style.display = 'inline';
+    fullText.style.display = 'none';
+    button.textContent = 'See More';
+  }
+}
+
+window.addEventListener('scroll', function() {
+  const nav = document.querySelector('.sticky-nav');
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+
+let currentReview = 0;
+const totalReviews = document.querySelectorAll('.review').length;
+let startX = 0;
+let isDragging = false;
+
+function moveCarousel(direction) {
+  const isMobile = window.innerWidth <= 768;
+  const reviewsPerView = isMobile ? 1 : 3;
+  const maxIndex = Math.max(0, totalReviews - reviewsPerView);
+  
+  currentReview += direction;
+  if (currentReview < 0) currentReview = maxIndex;
+  if (currentReview > maxIndex) currentReview = 0;
+  
+  const track = document.querySelector('.reviews-track');
+  const movePercent = isMobile ? currentReview * 100 : currentReview * 33.33;
+  track.style.transform = `translateX(-${movePercent}%)`;
+  
+  updatePaginationDots();
+}
+
+function goToSlide(index) {
+  const isMobile = window.innerWidth <= 768;
+  const reviewsPerView = isMobile ? 1 : 3;
+  const maxIndex = Math.max(0, totalReviews - reviewsPerView);
+  
+  currentReview = Math.min(index, maxIndex);
+  
+  const track = document.querySelector('.reviews-track');
+  const movePercent = isMobile ? currentReview * 100 : currentReview * 33.33;
+  track.style.transform = `translateX(-${movePercent}%)`;
+  
+  updatePaginationDots();
+}
+
+function updatePaginationDots() {
+  const isMobile = window.innerWidth <= 768;
+  const dotsContainer = isMobile ? '.mobile-dots' : '.desktop-dots';
+  const dots = document.querySelectorAll(`${dotsContainer} .dot`);
+  dots.forEach((dot, index) => {
+    dot.classList.toggle('active', index === currentReview);
+  });
+}
+
+// Touch/swipe support with real-time movement
+const carousel = document.querySelector('.reviews-carousel');
+const track = document.querySelector('.reviews-track');
+
+if (carousel && track) {
+  // Touch events
+  carousel.addEventListener('touchstart', e => {
+    startX = e.touches[0].clientX;
+    isDragging = true;
+    track.style.transition = 'none';
+  });
+  
+  carousel.addEventListener('touchmove', e => {
+    if (!isDragging) return;
+    const currentX = e.touches[0].clientX;
+    const diff = currentX - startX;
+    const isMobile = window.innerWidth <= 768;
+    const movePercent = isMobile ? currentReview * 100 : currentReview * 33.33;
+    track.style.transform = `translateX(${-movePercent + (diff * 0.1)}%)`;
+  });
+  
+  carousel.addEventListener('touchend', e => {
+    if (!isDragging) return;
+    const endX = e.changedTouches[0].clientX;
+    const diff = startX - endX;
+    
+    track.style.transition = 'transform 0.3s ease';
+    if (Math.abs(diff) > 50) {
+      moveCarousel(diff > 0 ? 1 : -1);
+    } else {
+      const isMobile = window.innerWidth <= 768;
+      const movePercent = isMobile ? currentReview * 100 : currentReview * 33.33;
+      track.style.transform = `translateX(-${movePercent}%)`;
+    }
+    isDragging = false;
+  });
+  
+  // Mouse events
+  carousel.addEventListener('mousedown', e => {
+    startX = e.clientX;
+    isDragging = true;
+    track.style.transition = 'none';
+    e.preventDefault();
+  });
+  
+  carousel.addEventListener('mousemove', e => {
+    if (!isDragging) return;
+    const currentX = e.clientX;
+    const diff = currentX - startX;
+    const isMobile = window.innerWidth <= 768;
+    const movePercent = isMobile ? currentReview * 100 : currentReview * 33.33;
+    track.style.transform = `translateX(${-movePercent + (diff * 0.1)}%)`;
+  });
+  
+  carousel.addEventListener('mouseup', e => {
+    if (!isDragging) return;
+    const diff = startX - e.clientX;
+    
+    track.style.transition = 'transform 0.3s ease';
+    if (Math.abs(diff) > 50) {
+      moveCarousel(diff > 0 ? 1 : -1);
+    } else {
+      const isMobile = window.innerWidth <= 768;
+      const movePercent = isMobile ? currentReview * 100 : currentReview * 33.33;
+      track.style.transform = `translateX(-${movePercent}%)`;
+    }
+    isDragging = false;
+  });
+}
+
+window.addEventListener('load', function() {
+  if (window.innerWidth <= 768) {
+    const grid = document.getElementById('gallery-grid');
+    const btn = document.getElementById('showMoreBtn');
+    const images = grid.querySelectorAll('img');
+    
+    if (images.length > 2) {
+      grid.classList.add('collapsed');
+      btn.style.display = 'block';
+    }
+  }
+});
+</script>
+
+</body>
+</html>
